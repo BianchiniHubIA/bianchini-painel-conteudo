@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:03:02+00:00",
+  "updatedAt": "2026-12-05T05:05:09+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -10,7 +10,7 @@
   ],
   "ecosystemTotals": {
     "accountsCount": 5,
-    "totalFollowers": 29038,
+    "totalFollowers": 29064,
     "totalMediaCount": 395,
     "estimatedViews30d": 71836,
     "meanEngagementRate": 0.64
@@ -88,9 +88,9 @@
       "targetAudience": "Empresários R$ 5M-100M/ano + Alunos do Método CRIAR",
       "website": "http://bianchinihub.com/academycomunidade",
       "fetchStatus": "live_socialblade",
-      "followers": 21458,
-      "followersDelta": -42,
-      "following": 1368,
+      "followers": 21485,
+      "followersDelta": -15,
+      "following": 1369,
       "mediaCount": 197,
       "engagementRate": 1.24,
       "engagementRateDelta": 0.38,
@@ -409,9 +409,9 @@
       "targetAudience": "CEOs, Fundadores, Diretores Executivos e Conselhos de Empresas",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 665,
-      "followersDelta": 0,
-      "following": 209,
+      "followers": 664,
+      "followersDelta": -1,
+      "following": 208,
       "mediaCount": 78,
       "engagementRate": 1.28,
       "engagementRateDelta": 0.0,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T04:43:42+00:00",
+  "updatedAt": "2026-12-12T23:29:15+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -10,7 +10,7 @@
   ],
   "ecosystemTotals": {
     "accountsCount": 5,
-    "totalFollowers": 29316,
+    "totalFollowers": 29315,
     "totalMediaCount": 382,
     "estimatedViews30d": 71836,
     "meanEngagementRate": 0.65
@@ -551,15 +551,15 @@
       "targetAudience": "Diretores, Gestoras, Empresários Sobrecarregados e Líderes de Equipe",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 5271,
-      "followersDelta": -1,
-      "following": 2075,
+      "followers": 5270,
+      "followersDelta": -2,
+      "following": 2081,
       "mediaCount": 59,
-      "engagementRate": 0.23,
-      "engagementRateDelta": -0.27,
-      "averageLikes": 11.12,
-      "averageComments": 1.19,
-      "healthScore": 60,
+      "engagementRate": 0.24,
+      "engagementRateDelta": -0.26,
+      "averageLikes": 11.31,
+      "averageComments": 1.25,
+      "healthScore": 61,
       "officialInsights30d": {
         "source": "Auditoria Autorizada No Victor (@isabianchini.ia - Apify Live + Social Blade em 03/11/2026; extra_pending no /igbot/health)",
         "views30d": 26400,

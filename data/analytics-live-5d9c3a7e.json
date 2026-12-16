@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T17:31:22+00:00",
+  "updatedAt": "2026-12-16T09:01:42+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -10,7 +10,7 @@
   ],
   "ecosystemTotals": {
     "accountsCount": 5,
-    "totalFollowers": 29346,
+    "totalFollowers": 29349,
     "totalMediaCount": 383,
     "estimatedViews30d": 71836,
     "meanEngagementRate": 0.39
@@ -268,7 +268,7 @@
       "fetchStatus": "live_socialblade",
       "followers": 1567,
       "followersDelta": -13,
-      "following": 249,
+      "following": 250,
       "mediaCount": 53,
       "engagementRate": 0.51,
       "engagementRateDelta": -0.11,
@@ -409,12 +409,12 @@
       "targetAudience": "CEOs, Fundadores, Diretores Executivos e Conselhos de Empresas",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 661,
-      "followersDelta": -4,
+      "followers": 664,
+      "followersDelta": -1,
       "following": 209,
       "mediaCount": 75,
-      "engagementRate": 1.29,
-      "engagementRateDelta": 0.01,
+      "engagementRate": 1.28,
+      "engagementRateDelta": 0.0,
       "averageLikes": 5.5,
       "averageComments": 3.0,
       "healthScore": 48,

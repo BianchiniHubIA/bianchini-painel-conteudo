@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:01:42+00:00",
+  "updatedAt": "2026-12-16T20:32:48+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -10,10 +10,10 @@
   ],
   "ecosystemTotals": {
     "accountsCount": 5,
-    "totalFollowers": 29349,
-    "totalMediaCount": 383,
+    "totalFollowers": 29366,
+    "totalMediaCount": 385,
     "estimatedViews30d": 71836,
-    "meanEngagementRate": 0.39
+    "meanEngagementRate": 0.4
   },
   "accounts": [
     {
@@ -88,13 +88,13 @@
       "targetAudience": "Empresários R$ 5M-100M/ano + Alunos do Método CRIAR",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 21766,
-      "followersDelta": 266,
+      "followers": 21781,
+      "followersDelta": 281,
       "following": 1382,
-      "mediaCount": 193,
-      "engagementRate": 0.0,
-      "engagementRateDelta": -0.86,
-      "averageLikes": 0.0,
+      "mediaCount": 195,
+      "engagementRate": 0.02,
+      "engagementRateDelta": -0.84,
+      "averageLikes": 5.0,
       "averageComments": 0.0,
       "healthScore": 58,
       "officialInsights30d": {
@@ -551,14 +551,14 @@
       "targetAudience": "Diretores, Gestoras, Empresários Sobrecarregados e Líderes de Equipe",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 5278,
-      "followersDelta": 6,
-      "following": 2090,
+      "followers": 5280,
+      "followersDelta": 8,
+      "following": 2091,
       "mediaCount": 62,
-      "engagementRate": 0.16,
-      "engagementRateDelta": -0.34,
-      "averageLikes": 7.94,
-      "averageComments": 0.44,
+      "engagementRate": 0.18,
+      "engagementRateDelta": -0.32,
+      "averageLikes": 9.0,
+      "averageComments": 0.5,
       "healthScore": 60,
       "officialInsights30d": {
         "source": "Auditoria Autorizada No Victor (@isabianchini.ia - Apify Live + Social Blade em 03/11/2026; extra_pending no /igbot/health)",

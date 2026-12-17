@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:50:18+00:00",
+  "updatedAt": "2026-12-17T10:40:59+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -11,7 +11,7 @@
   "ecosystemTotals": {
     "accountsCount": 5,
     "totalFollowers": 29363,
-    "totalMediaCount": 385,
+    "totalMediaCount": 382,
     "estimatedViews30d": 71836,
     "meanEngagementRate": 0.4
   },
@@ -90,7 +90,7 @@
       "fetchStatus": "live_socialblade",
       "followers": 21781,
       "followersDelta": 281,
-      "following": 1382,
+      "following": 1381,
       "mediaCount": 195,
       "engagementRate": 0.02,
       "engagementRateDelta": -0.84,
@@ -554,10 +554,10 @@
       "followers": 5280,
       "followersDelta": 8,
       "following": 2091,
-      "mediaCount": 62,
+      "mediaCount": 59,
       "engagementRate": 0.18,
       "engagementRateDelta": -0.32,
-      "averageLikes": 9.0,
+      "averageLikes": 9.19,
       "averageComments": 0.5,
       "healthScore": 60,
       "officialInsights30d": {

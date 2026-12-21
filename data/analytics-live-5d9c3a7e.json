@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:56:50+00:00",
+  "updatedAt": "2026-12-21T03:00:08+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -10,10 +10,10 @@
   ],
   "ecosystemTotals": {
     "accountsCount": 5,
-    "totalFollowers": 29380,
-    "totalMediaCount": 388,
+    "totalFollowers": 29388,
+    "totalMediaCount": 389,
     "estimatedViews30d": 71836,
-    "meanEngagementRate": 0.41
+    "meanEngagementRate": 0.4
   },
   "accounts": [
     {
@@ -88,8 +88,8 @@
       "targetAudience": "Empresários R$ 5M-100M/ano + Alunos do Método CRIAR",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 21803,
-      "followersDelta": 303,
+      "followers": 21814,
+      "followersDelta": 314,
       "following": 1382,
       "mediaCount": 199,
       "engagementRate": 0.02,
@@ -409,9 +409,9 @@
       "targetAudience": "CEOs, Fundadores, Diretores Executivos e Conselhos de Empresas",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 664,
-      "followersDelta": -1,
-      "following": 210,
+      "followers": 662,
+      "followersDelta": -3,
+      "following": 209,
       "mediaCount": 75,
       "engagementRate": 1.28,
       "engagementRateDelta": 0.0,
@@ -551,13 +551,13 @@
       "targetAudience": "Diretores, Gestoras, Empresários Sobrecarregados e Líderes de Equipe",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 5280,
-      "followersDelta": 8,
-      "following": 2094,
-      "mediaCount": 61,
-      "engagementRate": 0.22,
-      "engagementRateDelta": -0.28,
-      "averageLikes": 10.81,
+      "followers": 5279,
+      "followersDelta": 7,
+      "following": 2093,
+      "mediaCount": 62,
+      "engagementRate": 0.21,
+      "engagementRateDelta": -0.29,
+      "averageLikes": 10.06,
       "averageComments": 1.0,
       "healthScore": 60,
       "officialInsights30d": {

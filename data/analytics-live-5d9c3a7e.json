@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:33:08+00:00",
+  "updatedAt": "2026-12-22T04:46:23+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -10,10 +10,10 @@
   ],
   "ecosystemTotals": {
     "accountsCount": 5,
-    "totalFollowers": 29388,
+    "totalFollowers": 29403,
     "totalMediaCount": 389,
     "estimatedViews30d": 71836,
-    "meanEngagementRate": 0.4
+    "meanEngagementRate": 0.41
   },
   "accounts": [
     {
@@ -88,8 +88,8 @@
       "targetAudience": "Empresários R$ 5M-100M/ano + Alunos do Método CRIAR",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 21814,
-      "followersDelta": 314,
+      "followers": 21829,
+      "followersDelta": 329,
       "following": 1382,
       "mediaCount": 199,
       "engagementRate": 0.02,
@@ -266,8 +266,8 @@
       "targetAudience": "Marcas High-Ticket, Incorporadoras e Clínicas + Designers/Criadores",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 1559,
-      "followersDelta": -21,
+      "followers": 1558,
+      "followersDelta": -22,
       "following": 252,
       "mediaCount": 53,
       "engagementRate": 0.51,
@@ -409,8 +409,8 @@
       "targetAudience": "CEOs, Fundadores, Diretores Executivos e Conselhos de Empresas",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 662,
-      "followersDelta": -3,
+      "followers": 663,
+      "followersDelta": -2,
       "following": 209,
       "mediaCount": 75,
       "engagementRate": 1.28,
@@ -555,10 +555,10 @@
       "followersDelta": 7,
       "following": 2093,
       "mediaCount": 62,
-      "engagementRate": 0.21,
-      "engagementRateDelta": -0.29,
-      "averageLikes": 10.06,
-      "averageComments": 1.0,
+      "engagementRate": 0.22,
+      "engagementRateDelta": -0.28,
+      "averageLikes": 10.31,
+      "averageComments": 1.19,
       "healthScore": 60,
       "officialInsights30d": {
         "source": "Auditoria Autorizada No Victor (@isabianchini.ia - Apify Live + Social Blade em 03/11/2026; extra_pending no /igbot/health)",

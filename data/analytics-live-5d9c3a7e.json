@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T03:47:30+00:00",
+  "updatedAt": "2026-12-25T11:14:06+00:00",
   "sources": [
     "Instagram Graph API v21.0 Oficial (@victorbianchini.ia - 30 dias + Insights por Mídia: views, reach, saved, shares)",
     "Instagram Insights Oficial Logado (@lorenzogarcia.ia - 30 dias)",
@@ -10,7 +10,7 @@
   ],
   "ecosystemTotals": {
     "accountsCount": 5,
-    "totalFollowers": 29419,
+    "totalFollowers": 29418,
     "totalMediaCount": 389,
     "estimatedViews30d": 71836,
     "meanEngagementRate": 0.41
@@ -266,8 +266,8 @@
       "targetAudience": "Marcas High-Ticket, Incorporadoras e Clínicas + Designers/Criadores",
       "website": "http://www.bianchinihub.com",
       "fetchStatus": "live_socialblade",
-      "followers": 1556,
-      "followersDelta": -24,
+      "followers": 1555,
+      "followersDelta": -25,
       "following": 252,
       "mediaCount": 53,
       "engagementRate": 0.51,
